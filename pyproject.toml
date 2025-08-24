@@ -1,0 +1,20 @@
+[project]
+name = "turtle-graphics-showcase"
+version = "0.1.0"
+description = "Interactive turtle graphics project showcasing drawing patterns and animations"
+authors = [
+    {name = "Developer", email = "dev@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+turtle-graphics = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
